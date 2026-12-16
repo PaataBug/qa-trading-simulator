@@ -1,0 +1,132 @@
+.switcher,
+.scenarios,
+.run,
+.summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.switcher,
+.summary {
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.93rem;
+  gap: 4px 20px;
+}
+.switcher {
+  justify-content: space-between;
+  padding: 9px 0;
+}
+.scenarios {
+  gap: 0 clamp(14px, 3cqw, 32px);
+  color: var(--muted);
+}
+.scenarios button {
+  position: relative;
+}
+.scenarios button[aria-pressed='true'] {
+  color: var(--blue);
+  font-weight: 600;
+  cursor: default;
+  opacity: 1;
+}
+.scenarios button[aria-pressed='true']:before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.run {
+  gap: 18px;
+  color: var(--muted);
+}
+.run button {
+  color: var(--blue);
+}
+.run svg {
+  width: 16px;
+}
+.spread {
+  margin: clamp(24px, 3.5cqw, 40px) 0;
+}
+.status h2 {
+  font-size: clamp(2rem, 4.65cqw, 3.25rem);
+}
+.status h2:focus {
+  outline: none;
+}
+.summary {
+  padding: 14px 0;
+  color: var(--muted);
+}
+.summary span:first-child {
+  margin-right: auto;
+  font-weight: 600;
+}
+.summary b {
+  padding-left: 5px;
+  color: var(--ink);
+}
+.summary b.warning {
+  color: var(--umber);
+}
+.summary span:last-child b {
+  color: var(--blue);
+}
+.refresh span {
+  font-variant-numeric: tabular-nums;
+}
+@container (max-width:690px) {
+  .switcher {
+    padding: 4px 0;
+    gap: 0;
+  }
+  .scenarios,
+  .run {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .scenarios {
+    font-size: 0.88rem;
+    gap: 0 8px;
+  }
+  .run {
+    border-top: 1px solid var(--rule);
+  }
+  .run code,
+  .run button {
+    font-size: 0.84rem;
+  }
+  .spread {
+    margin: 12px 0 22px;
+  }
+  .status h2 {
+    font-size: clamp(1.9rem, 8.3cqw, 2.8rem);
+  }
+  .summary {
+    font-size: 0.86rem;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .summary span:first-child {
+    width: 100%;
+  }
+}
+@container (max-width:360px) {
+  .scenarios {
+    font-size: 0.8rem;
+    gap: 0 5px;
+  }
+  .scenarios button {
+    gap: 4px;
+  }
+  .scenarios button[aria-pressed='true']:before {
+    display: none;
+  }
+  .summary {
+    font-size: 0.79rem;
+  }
+  .account {
+    font-size: 0.8rem;
+  }
+}

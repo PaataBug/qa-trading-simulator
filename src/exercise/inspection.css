@@ -1,0 +1,238 @@
+.labNav,
+.caseLine,
+.proof {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.5cqw, 30px);
+}
+.labNav {
+  align-self: stretch;
+}
+.labNav button {
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+.labNav [aria-pressed="true"],
+.inspectLink,
+.inspection button:not(.step),
+.caseLine strong,
+.detail strong,
+.detail summary {
+  color: var(--blue);
+}
+.labNav [aria-pressed="true"] {
+  border-color: currentColor;
+}
+.inspectLink {
+  margin-top: 8px;
+}
+.caseLine {
+  padding: 10px 0;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.96rem;
+}
+.caseLine button {
+  margin-left: auto;
+}
+.caseLine strong,
+.detail strong {
+  font-weight: 600;
+}
+.finding {
+  margin: clamp(26px, 4cqw, 48px) 0;
+}
+.finding h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2.35rem, 5.5cqw, 3.85rem);
+}
+.finding p {
+  font-size: clamp(1rem, 2.1cqw, 1.35rem);
+  color: #394049;
+}
+.history {
+  display: grid;
+  grid-template-columns: 42% minmax(0, 1fr);
+  align-content: start;
+  position: relative;
+}
+.history > h2,
+.step {
+  grid-column: 1;
+  margin-right: 3cqw;
+}
+.history > h2 {
+  font-size: clamp(2rem, 4cqw, 2.7rem);
+  margin-bottom: 18px;
+}
+.step {
+  display: grid;
+  grid-template-columns: 2.5em 1fr auto;
+  gap: 6px;
+  text-align: left;
+  padding: 10px 9px;
+  min-height: 54px;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 400;
+  font-size: clamp(0.92rem, 1.8cqw, 1.1rem);
+}
+.step span:first-child {
+  text-align: center;
+}
+.step[aria-pressed="true"] {
+  color: var(--blue);
+  background: #e9edfa;
+  box-shadow: inset 3px 0 var(--blue);
+  font-weight: 600;
+}
+.step[aria-pressed="true"] span:first-child:before {
+  content: "•";
+  position: absolute;
+  left: 9px;
+}
+.step:hover {
+  background: #eef1fb;
+  text-decoration: none;
+}
+.detail {
+  grid-column: 2;
+  grid-row: 1 / span var(--rows) !important;
+  padding-left: 3.7cqw;
+  border-left: 1px solid var(--rule);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.detail strong {
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  letter-spacing: 0.015em;
+}
+.detail h2 {
+  font-size: clamp(1.8rem, 3.4cqw, 2.3rem);
+  margin: 16px 0 22px;
+  letter-spacing: -0.045em;
+}
+.detail summary {
+  cursor: pointer;
+  padding: 13px 0;
+}
+.detail dd {
+  max-width: 100%;
+}
+.detail p {
+  margin-top: 20px;
+  color: var(--muted);
+}
+.diff > div {
+  display: grid;
+  grid-template-columns: 32% 34% 34%;
+  align-items: center;
+  min-height: 45px;
+  border-bottom: 1px solid var(--rule);
+}
+.diff > div > * {
+  padding-right: 4px;
+}
+.diff b {
+  font-weight: 600;
+}
+.orderLink {
+  min-height: 42px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.inspection .different .orderLink {
+  color: var(--umber);
+  font-weight: 700;
+}
+.proof {
+  gap: 12px;
+  margin: 30px 0 0;
+  font-size: 1.06rem;
+}
+.proof svg {
+  width: 24px;
+  height: 24px;
+  color: var(--umber);
+}
+.verified svg {
+  color: var(--green);
+}
+.backDesk {
+  display: flex;
+  width: 100%;
+  justify-content: start;
+  margin-top: 32px;
+  padding: 18px 0;
+  border-top: 1px solid var(--ink);
+}
+@container (max-width:760px) {
+  .labNav {
+    width: 100%;
+    order: 3;
+    gap: 24px;
+  }
+  .caseLine {
+    gap: 8px 15px;
+    padding: 12px 0 3px;
+    font-size: 0.87rem;
+  }
+  .caseLine button {
+    font-size: 0.85rem;
+  }
+  .history {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .history > h2,
+  .step {
+    margin-right: 0;
+  }
+  .history > h2 {
+    margin-bottom: 10px;
+  }
+  .detail {
+    grid-column: 1;
+    grid-row: var(--mobile) !important;
+    border: 0;
+    border-bottom: 1px solid var(--ink);
+    padding: 18px 6px 14px;
+  }
+  .step {
+    padding-inline: 6px;
+    grid-template-columns: 2.6em 1fr auto;
+  }
+  .step[aria-pressed="true"] span:first-child:before {
+    left: 8px;
+  }
+  .proof {
+    align-items: start;
+    font-size: 0.96rem;
+  }
+}
+@container (max-width:485px) {
+  .diff > div {
+    grid-template-columns: 1fr 1fr;
+    padding: 7px 0;
+    font-size: 0.92rem;
+    gap: 2px;
+  }
+  .diff > div > span:first-child {
+    grid-column: 1/-1;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .diff > div:first-child {
+    position: sticky;
+    top: 0;
+    background: var(--paper);
+  }
+  .detail h2 {
+    font-size: 1.65rem;
+  }
+  .detail dd {
+    font-size: 0.9rem;
+  }
+  .step {
+    font-size: 0.89rem;
+  }
+}

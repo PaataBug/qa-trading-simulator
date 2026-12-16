@@ -1,0 +1,66 @@
+.entry header,
+.entry footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  font-size: 1.04rem;
+  padding: 10px 0;
+  overflow-wrap: anywhere;
+}
+.entry header a,
+.entry footer a {
+  color: var(--blue);
+  font-weight: 600;
+  max-width: 100%;
+}
+.entry header span {
+  color: var(--dim);
+}
+.entry .aiReview {
+  margin: 0;
+}
+.entry h1 {
+  font: normal clamp(2.25rem, 5cqw, 3.4rem)/1.1 var(--serif);
+  letter-spacing: -0.047em;
+  margin: 8px 0 12px;
+}
+.entry .aiIntro {
+  max-width: 95ch;
+}
+.entry .aiModes {
+  margin: 12px 0 4px;
+}
+.entry .aiState {
+  padding: 7px 0;
+}
+@container (max-width:750px) {
+  .entry header span {
+    display: none;
+  }
+  .entry header {
+    padding: 2px 0;
+  }
+  .entry .aiIntro {
+    font-size: 0.94rem;
+    margin-bottom: 6px;
+  }
+  .entry .aiCheck {
+    margin-top: 12px;
+    padding-top: 10px;
+  }
+  .entry .aiSplit h3 {
+    margin: 8px 0;
+  }
+  .entry .aiSplit {
+    padding-top: 10px;
+  }
+  .entry .aiSplit blockquote {
+    line-height: 1.45;
+    margin-top: 8px;
+  }
+  .entry .aiCheck .aiSuggested {
+    font-size: 1.1rem;
+  }
+}

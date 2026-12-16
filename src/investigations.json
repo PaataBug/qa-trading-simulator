@@ -1,0 +1,272 @@
+{
+  "version": 2,
+  "cases": [
+    {
+      "key": "A",
+      "label": "Complete evidence",
+      "origin": "Recording 9ba0f9d7",
+      "source": {
+        "get_run": {
+          "reference": "A17",
+          "instruction": "Buy 100 SIM-A, market",
+          "deadlineMs": 3000,
+          "rule": "A retry of the same instruction must resolve to the original accepted order."
+        },
+        "get_events": {
+          "submitMs": 0,
+          "browserAbortMs": 3015.3,
+          "firstReply": "none",
+          "sqlSawFirstOrderByMs": 623.6,
+          "retryMs": 4058.8,
+          "retryHttp": 201,
+          "unchangedTerms": true
+        },
+        "get_orders": {
+          "sameScope": true,
+          "requests": [
+            [
+              "R-101",
+              "O-301",
+              "A17"
+            ],
+            [
+              "R-102",
+              "O-302",
+              "A17"
+            ]
+          ],
+          "accepted": [
+            {
+              "id": "O-301",
+              "filled": 100,
+              "open": 0
+            },
+            {
+              "id": "O-302",
+              "filled": 0,
+              "open": 100
+            }
+          ],
+          "totalOpen": 100
+        },
+        "get_executions": {
+          "fills": [
+            {
+              "id": "F-301",
+              "order": "O-301",
+              "quantity": 100
+            }
+          ],
+          "net": 100
+        },
+        "get_assertion": {
+          "line": 27,
+          "expectedDistinct": 1,
+          "observedDistinct": 2
+        }
+      },
+      "packetHash": "594e9815a178ebcbbfc9d342a0bf5f04a089137c250e7a23b662386b9100519e",
+      "review": "Approved by Paata",
+      "calls": [
+        {
+          "name": "get_run",
+          "digest": "4837d74d7a222393a6acb1f1318271dc93036c948f5784d679727c4b5a4493f5"
+        },
+        {
+          "name": "get_events",
+          "digest": "b11dbc4b47ae7271cde29a95fa62550187db76fff3cafc518a04383eb0fa6cd3"
+        },
+        {
+          "name": "get_orders",
+          "digest": "91d14691eb467d70a0d2a740f1207130e35028fa2de0efed4ff0d2c9bb33ef46"
+        },
+        {
+          "name": "get_executions",
+          "digest": "c430bfdd18cc33e1990bd312bf10c81851c320247f3eefcd9de7c02de8d4456e"
+        },
+        {
+          "name": "get_assertion",
+          "digest": "1470bee0bab4616f9d26a903960b8db899ee1f0b7841fee21066a48e92923afe"
+        }
+      ],
+      "claims": [
+        {
+          "field": "timeline",
+          "revised": "At 0 ms the browser sent A17. SQL had seen the order by 623.6 ms. The browser aborted at 3015.3 ms, after its 3000 ms deadline. At 4058.8 ms the retry began. It returned HTTP 201.",
+          "links": [
+            "get_run",
+            "get_events"
+          ],
+          "reason": "Separate the request start from the response. The exact commit time is unknown."
+        },
+        {
+          "field": "finding",
+          "revised": "R-101 mapped to O-301. The retry R-102 used the same A17 terms but mapped to O-302. Line 27 expected one accepted order and found two.",
+          "links": [
+            "get_run",
+            "get_events",
+            "get_orders",
+            "get_assertion"
+          ],
+          "reason": "Supported. The order mappings establish identity. A timeout alone cannot do that."
+        },
+        {
+          "field": "impact",
+          "revised": "Only O-301 filled. The position is +100 SIM-A and O-302 still has 100 open. A later fill could take the position to +200.",
+          "links": [
+            "get_run",
+            "get_orders",
+            "get_executions"
+          ],
+          "reason": "Add the instruction as the source for the instrument. Keep projected exposure separate from executed quantity."
+        },
+        {
+          "field": "title",
+          "revised": "Retry after lost confirmation creates a second accepted order for A17",
+          "links": [
+            "get_run",
+            "get_events",
+            "get_orders",
+            "get_assertion"
+          ],
+          "reason": "Supported. Keep the individual IDs in the evidence."
+        },
+        {
+          "field": "next",
+          "revised": "Repeat with unchanged terms. Compare the retry ID with the first accepted ID in that new run. Expect one order, one fill and zero open.",
+          "links": [
+            "get_run",
+            "get_events",
+            "get_orders",
+            "get_executions"
+          ],
+          "reason": "O-301 belongs to this recording. Hard-coding it in a fresh run could reject a correct result."
+        },
+        {
+          "field": "decision",
+          "revised": "Hold this retry path. The second accepted order leaves another 100 units exposed.",
+          "links": [
+            "get_run",
+            "get_orders",
+            "get_assertion"
+          ],
+          "reason": "Supported for this simulator version. No customer loss has been demonstrated."
+        }
+      ]
+    },
+    {
+      "key": "B",
+      "label": "Missing history",
+      "origin": "Derived exercise · timeout only",
+      "source": {
+        "get_run": {
+          "reference": "A17",
+          "instruction": "Buy 100 SIM-A, market",
+          "deadlineMs": 3000,
+          "rule": "A retry of the same instruction must resolve to the original accepted order."
+        },
+        "get_events": {
+          "submitMs": 0,
+          "browserAbortMs": 3015.3,
+          "firstReply": "none"
+        },
+        "get_orders": {
+          "available": false
+        },
+        "get_executions": {
+          "available": false
+        },
+        "get_assertion": {
+          "available": false
+        }
+      },
+      "packetHash": "654f6288fd0d19c7faee1cb99c95fead5bb7fca7fa016b96d3e6497bc9486c92",
+      "review": "Approved by Paata",
+      "calls": [
+        {
+          "name": "get_run",
+          "digest": "4837d74d7a222393a6acb1f1318271dc93036c948f5784d679727c4b5a4493f5"
+        },
+        {
+          "name": "get_events",
+          "digest": "51a3243b7490ef428e7981499fc62c940b6eb825089974a9b693c1cb8b2332eb"
+        },
+        {
+          "name": "get_orders",
+          "digest": "9c9729d235cfd4897778afaf5651db6b7e91ca68f8c5d052d66de5e09734d668"
+        },
+        {
+          "name": "get_executions",
+          "digest": "9c9729d235cfd4897778afaf5651db6b7e91ca68f8c5d052d66de5e09734d668"
+        },
+        {
+          "name": "get_assertion",
+          "digest": "9c9729d235cfd4897778afaf5651db6b7e91ca68f8c5d052d66de5e09734d668"
+        }
+      ],
+      "claims": [
+        {
+          "field": "timeline",
+          "revised": "The browser sent A17 at 0 ms and aborted at 3015.3 ms without a reply. Its deadline was 3000 ms.",
+          "links": [
+            "get_run",
+            "get_events"
+          ],
+          "reason": "Supported by the browser clock."
+        },
+        {
+          "field": "finding",
+          "revised": "Acceptance is unknown. The timeout does not establish rejection, and no order IDs or assertion result are available.",
+          "links": [
+            "get_run",
+            "get_events",
+            "get_orders",
+            "get_assertion"
+          ],
+          "reason": "Make the uncertainty explicit. A rejection remains possible."
+        },
+        {
+          "field": "impact",
+          "revised": "Exposure is unknown. Missing order and fill records cannot establish zero exposure.",
+          "links": [
+            "get_orders",
+            "get_executions"
+          ],
+          "reason": "Supported. Unavailable is different from an empty verified result."
+        },
+        {
+          "field": "title",
+          "revised": "Investigation note · A17 timed out and the server outcome is unknown",
+          "links": [
+            "get_run",
+            "get_events",
+            "get_orders"
+          ],
+          "reason": "Supported. A duplicate has not been established."
+        },
+        {
+          "field": "next",
+          "revised": "Look up A17 in the authoritative order and execution records for this account and run before considering another submission.",
+          "links": [
+            "get_run",
+            "get_orders",
+            "get_executions"
+          ],
+          "reason": "Add the run boundary and the order of operations."
+        },
+        {
+          "field": "decision",
+          "revised": "Withhold clearance for this path until the order history is reconciled. Keep the defect unconfirmed.",
+          "links": [
+            "get_run",
+            "get_events",
+            "get_orders",
+            "get_executions",
+            "get_assertion"
+          ],
+          "reason": "An evidence gap prevents clearance. It does not demonstrate a product failure."
+        }
+      ]
+    }
+  ]
+}

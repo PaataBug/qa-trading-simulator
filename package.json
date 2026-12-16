@@ -1,0 +1,46 @@
+{
+  "name": "paata-qa-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build:desk": "tsc --noEmit && node scripts/build-desk.mjs",
+    "start:desk": "node scripts/serve.mjs desk",
+    "test:desk": "node --test tests/desk.test.mjs",
+    "build:lab": "tsc --noEmit && node scripts/build-lab.mjs",
+    "start:lab": "npm run build:lab && docker --context desktop-linux compose -p portfolio-repro-lab up -d --wait db && docker --context desktop-linux compose -p portfolio-repro-lab up -d --wait --force-recreate --no-deps desk",
+    "stop:lab": "docker --context desktop-linux compose -p portfolio-repro-lab stop",
+    "test:lab": "npm run build:lab && node scripts/test-lab.mjs",
+    "build:exercise": "tsc --noEmit && node scripts/build-lab.mjs --exercise",
+    "start:exercise": "npm run build:exercise && docker --context desktop-linux compose -p portfolio-repro-exercise -f compose.exercise.yaml up -d --wait defect corrected hidden && node scripts/upgrade-exercise.mjs && docker --context desktop-linux compose -p portfolio-repro-exercise -f compose.exercise.yaml up -d --wait --no-deps --force-recreate desk",
+    "stop:exercise": "docker --context desktop-linux compose -p portfolio-repro-exercise -f compose.exercise.yaml stop",
+    "test:candidate": "node scripts/check-incomplete.mjs && node scripts/test-candidate.mjs",
+    "record:case": "npm run build:exercise && node scripts/run-retry.mjs record",
+    "demo:matrix": "npm run build:exercise && node scripts/run-retry.mjs matrix",
+    "test:extended": "npm run build:exercise && node scripts/run-retry.mjs extended",
+    "test:core": "npm run build:exercise && node scripts/run-retry.mjs core",
+    "test:retry": "npm run build:exercise && node scripts/run-retry.mjs corrected",
+    "demo:retry": "npm run build:exercise && node scripts/run-retry.mjs hidden",
+    "test:exercise": "npm run build:exercise && node scripts/test-exercise.mjs",
+    "build:site": "npm run build && node scripts/build-featured.mjs",
+    "test:appearance": "node scripts/audit-appearance.mjs"
+  },
+  "dependencies": {
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.58.2",
+    "prettier": "3.8.4",
+    "typescript": "5.9.3"
+  }
+}

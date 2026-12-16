@@ -1,0 +1,133 @@
+.resultTitle,
+.totals,
+.call,
+.verdict {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 20px;
+  flex-wrap: wrap;
+}
+.verdict {
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  gap: 8px;
+  font-size: 1.03rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.verdict.hold {
+  color: #ab320c;
+}
+.verdict.pass {
+  color: var(--green);
+}
+.decision {
+  border-top: 1px solid var(--ink);
+  padding-top: 30px;
+  margin-top: 36px;
+}
+.decision h2 {
+  font-size: clamp(2rem, 4cqw, 2.65rem);
+  margin: 0;
+}
+.totals div {
+  display: grid;
+  grid-template-columns: repeat(3, auto auto);
+  gap: 6px;
+  font-size: 1.05rem;
+}
+.totals b:not(:last-child) {
+  margin-right: 15px;
+}
+.totals b:last-child {
+  color: var(--blue);
+}
+.decision table {
+  margin: 19px 0 0;
+}
+.decision th {
+  font-size: 0.96rem;
+}
+.decision td {
+  padding-block: 6px;
+  font-size: 1.035rem;
+}
+.decision tr.extra {
+  background: #f9f2e6;
+}
+.decision tr.extra td:first-child {
+  box-shadow: -7px 0 #f9f2e6;
+}
+.decision .warning {
+  color: var(--umber);
+  font-weight: 600;
+}
+.call {
+  margin: 40px 0 12px;
+  border-top: 1px solid var(--rule);
+  padding-top: 28px;
+}
+.reason {
+  font-size: clamp(1.05rem, 1.9cqw, 1.22rem);
+  max-width: 94ch;
+}
+#checks {
+  margin-top: 24px;
+}
+#checks > div {
+  display: grid;
+  grid-template-columns: 25% 1fr;
+  border-top: 1px solid var(--rule);
+  padding: 12px 0;
+  gap: 8px;
+}
+#checks strong {
+  font-weight: 600;
+}
+.detail {
+  scroll-margin-top: 25px;
+}
+@container (max-width:690px) {
+  .decision {
+    margin-top: 24px;
+    padding-top: 22px;
+  }
+  .totals div {
+    font-size: 0.93rem;
+    gap: 4px;
+  }
+  .totals b:not(:last-child) {
+    margin-right: 6px;
+  }
+  .decision td {
+    padding: 0;
+    font-size: 0.94rem;
+  }
+  .decision td button {
+    min-height: 25px;
+  }
+  .decision tr.extra {
+    box-shadow: 0 0 0 6px #f9f2e6;
+  }
+  .decision table {
+    margin-top: 8px;
+  }
+  .call {
+    margin-top: 22px;
+    gap: 3px 20px;
+  }
+  #checks > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+@container (max-width:335px) {
+  .totals div {
+    font-size: 0.82rem;
+  }
+  .totals b:not(:last-child) {
+    margin-right: 3px;
+  }
+}

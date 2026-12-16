@@ -1,0 +1,7 @@
+{
+  "src/release.json": "c87b9c90df7371eb607e2239e45bcc749584599b4e561f8c3aa4138cc986e7d4",
+  "src/review-copy.json": "eba99710f9190d07e9e3090a79da5a03973a734bbfa8ee0c5f0e6efe735ff7ca",
+  "src/history.json": "57c0ab680d170d7f37dc3069f4c2ed908bc4a9dffaa279e5e52329f28e3c2084",
+  "docs/Release-decision.pdf": "c004cf7149c13d4cbcd647c3cf07c9db7af81fb6778ff2abbd706c4569a1caf9",
+  "scripts/memo.py": "ce0f1f4354724c785c8af32af7988ae05dd852aa375ff47816757b2e2f5eac45"
+}

@@ -1,0 +1,134 @@
+:root {
+  --card: #fffef9;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ink: #f1f0e8;
+  --paper: #13181e;
+  --dim: #b7c0ca;
+  --blue: #9cb7ff;
+  --hair: #384351;
+  --card: #1b222b;
+  --rule: #566271;
+  --step: #687380;
+  --halo: #9cb7ff2e;
+  --net: #54616e;
+  --field: #212b36;
+  --selection: #253754;
+  --success: #80dbc0;
+  --warning: #ffa987;
+}
+[data-theme='dark'] .art0 {
+  --tint: #20335d;
+  --print: #a7c0ff;
+}
+[data-theme='dark'] .art1 {
+  --tint: #472e29;
+  --print: #ffb18b;
+}
+[data-theme='dark'] .art2 {
+  --tint: #163b36;
+  --print: #80dec7;
+}
+[data-theme='dark'] .art3 {
+  --tint: #3c3322;
+  --print: #f3c57c;
+}
+[data-theme='dark'] .art4 {
+  --tint: #312b4e;
+  --print: #c4adff;
+}
+[data-theme='dark'] .art5 {
+  --tint: #183543;
+  --print: #8dd5ec;
+}
+[data-theme='dark'] .art6 {
+  --tint: #472633;
+  --print: #ffabc3;
+}
+[data-theme='dark'] .art7 {
+  --tint: #2a3823;
+  --print: #c4dd8c;
+}
+[data-theme='dark'] .art8 {
+  --tint: #253450;
+  --print: #a5c4ff;
+}
+[data-theme='dark'] .city path[fill] {
+  fill: var(--paper);
+}
+[data-theme='dark'] .city > circle {
+  fill: #91a7d5;
+}
+[data-theme='dark'] .plead p,
+[data-theme='dark'] .who p {
+  color: var(--dim);
+}
+.appearance {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 2px;
+  border: 1px solid var(--hair);
+  border-radius: 24px;
+  padding: 2px;
+}
+.appearance button {
+  width: 38px;
+  min-height: 36px;
+  justify-content: center;
+  color: var(--dim);
+  border-radius: 20px;
+}
+.appearance button[aria-pressed='true'] {
+  color: var(--blue);
+  background: var(--selection, #e6ebfc);
+  box-shadow: inset 0 0 0 1px var(--blue);
+}
+.appearance button:hover {
+  color: var(--blue);
+}
+#training .sh {
+  row-gap: 6px;
+  flex-wrap: wrap;
+}
+.mast nav {
+  margin-left: auto;
+  margin-right: 14px;
+}
+@container (max-width:680px) {
+  header.mast {
+    display: flex;
+    gap: 0 6px;
+    padding-top: 10px;
+  }
+  .mast nav {
+    order: 3;
+    flex-basis: 100%;
+    margin: 0;
+  }
+  .appearance button {
+    width: 35px;
+  }
+}
+@container (max-width:485px) {
+  #training .sh h2 {
+    font-size: 1.9rem;
+  }
+  #training .sh {
+    align-items: center;
+  }
+}
+@container (max-width:410px) {
+  #training .sh {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+@media (forced-colors: active) {
+  .appearance button[aria-pressed='true'] {
+    outline: 2px solid Highlight;
+    outline-offset: -3px;
+  }
+}

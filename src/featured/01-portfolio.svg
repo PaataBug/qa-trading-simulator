@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" font-weight="normal" role="img" aria-labelledby="title">
+ <title id="title">One instruction. Two orders. Two tickets show O-301 filled and O-302 open. Position +100, another 100 open.</title>
+ <rect width="1200" height="628" fill="#fbf8ee"/>
+ <path d="M64 92H1136M64 533H1136" stroke="#151e35" stroke-width="2"/>
+ <text x="72" y="66" text-anchor="start" fill="#151e35" font-family="Arial" font-size="23" font-weight="bold" letter-spacing="2.5">01    /    RELEASE REVIEW</text>
+ <text x="1126" y="66" text-anchor="end" fill="#151e35" font-family="Consolas" font-size="27" font-weight="bold">A17</text>
+ <text x="72" y="258" text-anchor="start" fill="#151e35" font-family="Georgia" font-size="77" letter-spacing="-4">One instruction.</text>
+ <text x="70" y="371" text-anchor="start" fill="#203fb6" font-family="Georgia" font-size="97" font-style="italic" letter-spacing="-4">Two orders.</text>
+ <text x="77" y="464" text-anchor="start" fill="#151e35" font-family="Segoe UI" font-size="35" font-weight="600">+100 position   /   100 open</text>
+ <path d="M654 322h19q18 0 18-18v-60q0-18 18-18h91M675 322q16 0 16 18v68q0 18 18 18h91" fill="none" stroke="#203fb6" stroke-width="5"/><circle cx="653" cy="322" r="10" fill="#203fb6"/><g transform="translate(732 115) rotate(-8 165 97)">
+ <path d="M0 0H334V123a13 13 0 0 0 0 26V202H0V149a13 13 0 0 0 0-26Z" stroke="#151e35" stroke-width="3" fill="#fbf8ee"/>
+ <path d="M15 136H319" fill="none" stroke="#151e35" stroke-width="2" stroke-dasharray="7 6"/>
+ <text x="24" y="40" text-anchor="start" fill="#151e35" font-family="Arial" font-size="21" font-weight="bold" letter-spacing="2.5">BUY  100</text>
+ <text x="23" y="110" text-anchor="start" fill="#151e35" font-family="Consolas" font-size="65" font-weight="bold">O-301</text>
+ <text x="24" y="180" text-anchor="start" fill="#151e35" font-family="Arial" font-size="23" font-weight="bold" letter-spacing="2.5">FILLED</text>
+ <circle cx="283" cy="64" r="25" stroke="#203fb6" stroke-width="4" fill="none"/>
+ <path d="M270 64l9 10 17-20" stroke="#203fb6" stroke-linecap="round" stroke-width="5" fill="none"/>
+ <rect x="180" y="155" width="1" height="29" fill="#151e35"/><rect x="186" y="155" width="3" height="29" fill="#151e35"/><rect x="192" y="155" width="5" height="29" fill="#151e35"/><rect x="198" y="155" width="2" height="29" fill="#151e35"/><rect x="204" y="155" width="4" height="29" fill="#151e35"/><rect x="210" y="155" width="1" height="29" fill="#151e35"/><rect x="216" y="155" width="3" height="29" fill="#151e35"/><rect x="222" y="155" width="5" height="29" fill="#151e35"/><rect x="228" y="155" width="2" height="29" fill="#151e35"/><rect x="234" y="155" width="4" height="29" fill="#151e35"/><rect x="240" y="155" width="1" height="29" fill="#151e35"/><rect x="246" y="155" width="3" height="29" fill="#151e35"/><rect x="252" y="155" width="5" height="29" fill="#151e35"/><rect x="258" y="155" width="2" height="29" fill="#151e35"/><rect x="264" y="155" width="4" height="29" fill="#151e35"/><rect x="270" y="155" width="1" height="29" fill="#151e35"/><rect x="276" y="155" width="3" height="29" fill="#151e35"/><rect x="282" y="155" width="5" height="29" fill="#151e35"/><rect x="288" y="155" width="2" height="29" fill="#151e35"/><rect x="294" y="155" width="4" height="29" fill="#151e35"/><rect x="300" y="155" width="1" height="29" fill="#151e35"/>
+ </g><g transform="translate(763 294) rotate(7 165 97)">
+ <path d="M0 0H334V123a13 13 0 0 0 0 26V202H0V149a13 13 0 0 0 0-26Z" stroke="#151e35" stroke-width="3" fill="#203fb6"/>
+ <path d="M15 136H319" fill="none" stroke="#fbf8ee" stroke-width="2" stroke-dasharray="7 6"/>
+ <text x="24" y="40" text-anchor="start" fill="#fbf8ee" font-family="Arial" font-size="21" font-weight="bold" letter-spacing="2.5">BUY  100</text>
+ <text x="23" y="110" text-anchor="start" fill="#fbf8ee" font-family="Consolas" font-size="65" font-weight="bold">O-302</text>
+ <text x="24" y="180" text-anchor="start" fill="#fbf8ee" font-family="Arial" font-size="23" font-weight="bold" letter-spacing="2.5">OPEN</text>
+ <circle cx="283" cy="64" r="25" stroke="#fbf8ee" stroke-width="4" fill="none"/>
+ <path d="M283 50v15l10 6" stroke="#fbf8ee" stroke-linecap="round" stroke-width="5" fill="none"/>
+ <rect x="180" y="155" width="1" height="29" fill="#fbf8ee"/><rect x="186" y="155" width="3" height="29" fill="#fbf8ee"/><rect x="192" y="155" width="5" height="29" fill="#fbf8ee"/><rect x="198" y="155" width="2" height="29" fill="#fbf8ee"/><rect x="204" y="155" width="4" height="29" fill="#fbf8ee"/><rect x="210" y="155" width="1" height="29" fill="#fbf8ee"/><rect x="216" y="155" width="3" height="29" fill="#fbf8ee"/><rect x="222" y="155" width="5" height="29" fill="#fbf8ee"/><rect x="228" y="155" width="2" height="29" fill="#fbf8ee"/><rect x="234" y="155" width="4" height="29" fill="#fbf8ee"/><rect x="240" y="155" width="1" height="29" fill="#fbf8ee"/><rect x="246" y="155" width="3" height="29" fill="#fbf8ee"/><rect x="252" y="155" width="5" height="29" fill="#fbf8ee"/><rect x="258" y="155" width="2" height="29" fill="#fbf8ee"/><rect x="264" y="155" width="4" height="29" fill="#fbf8ee"/><rect x="270" y="155" width="1" height="29" fill="#fbf8ee"/><rect x="276" y="155" width="3" height="29" fill="#fbf8ee"/><rect x="282" y="155" width="5" height="29" fill="#fbf8ee"/><rect x="288" y="155" width="2" height="29" fill="#fbf8ee"/><rect x="294" y="155" width="4" height="29" fill="#fbf8ee"/><rect x="300" y="155" width="1" height="29" fill="#fbf8ee"/>
+ </g>
+ <text x="73" y="587" text-anchor="start" fill="#151e35" font-family="Georgia" font-size="29" >Paata Bugianishvili</text>
+ <text x="1127" y="586" text-anchor="end" fill="#151e35" font-family="Segoe UI" font-size="23" >Trading simulator</text>
+ </svg>

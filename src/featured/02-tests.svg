@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" font-weight="normal" role="img" aria-labelledby="title">
+ <title id="title">What should a retry return? A test panel shows one expected order ID and two observed.</title>
+ <rect width="1200" height="628" fill="#203fb6"/>
+ <path d="M64 92H1136M64 533H1136" stroke="#fbf8ee" stroke-width="2"/>
+ <text x="72" y="66" text-anchor="start" fill="#fbf8ee" font-family="Arial" font-size="23" font-weight="bold" letter-spacing="2.5">02    /    TEST AUTOMATION</text>
+ <text x="1126" y="66" text-anchor="end" fill="#fbf8ee" font-family="Consolas" font-size="27" font-weight="bold">A17</text>
+ <text x="72" y="258" text-anchor="start" fill="#fbf8ee" font-family="Georgia" font-size="93" letter-spacing="-4">What should</text>
+ <text x="70" y="371" text-anchor="start" fill="#f8e0a8" font-family="Georgia" font-size="86" font-style="italic" letter-spacing="-4">a retry return?</text>
+ <text x="77" y="464" text-anchor="start" fill="#fbf8ee" font-family="Segoe UI" font-size="35" font-weight="600">Expected 1   /   Observed 2</text>
+ <g transform="translate(733 136) rotate(6 180 170)">
+ <rect x="13" y="15" width="374" height="338" rx="13" fill="#151e35"/><rect width="374" height="338" rx="13" fill="#fbf8ee" stroke="#151e35" stroke-width="4"/>
+ <path d="M0 59H374M24 209H350" fill="none" stroke="#151e35" stroke-width="3"/>
+ <circle cx="26" cy="30" r="8" fill="#203fb6"/><circle cx="53" cy="30" r="8" fill="#203fb6"/><circle cx="80" cy="30" r="8" fill="#203fb6"/>
+ <text x="167" y="38" text-anchor="start" fill="#151e35" font-family="Consolas" font-size="24" font-weight="bold">line 27</text>
+ <text x="28" y="111" text-anchor="start" fill="#151e35" font-family="Consolas" font-size="36" font-weight="bold">&gt; ids.length</text>
+ <text x="28" y="179" text-anchor="start" fill="#203fb6" font-family="Consolas" font-size="35" font-weight="bold">expected</text><text x="290" y="182" text-anchor="start" fill="#203fb6" font-family="Consolas" font-size="61" font-weight="bold">1</text>
+ <text x="28" y="280" text-anchor="start" fill="#151e35" font-family="Consolas" font-size="35" font-weight="bold">observed</text><text x="290" y="286" text-anchor="start" fill="#151e35" font-family="Consolas" font-size="61" font-weight="bold">2</text>
+ <path d="M340 244c-27-48-98 5-70 44s99 5 76-42c-7-14-32-26-56-15" fill="none" stroke="#ef6949" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <text x="73" y="587" text-anchor="start" fill="#fbf8ee" font-family="Georgia" font-size="29" >Paata Bugianishvili</text>
+ <text x="1127" y="586" text-anchor="end" fill="#fbf8ee" font-family="Segoe UI" font-size="23" >Trading simulator</text>
+ </svg>

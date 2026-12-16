@@ -1,0 +1,272 @@
+.lead {
+  margin: 65px 0 12px;
+  border-block: 2px solid var(--ink);
+  overflow-wrap: anywhere;
+}
+.leadBar,
+.leadNav,
+.lead .riskList button,
+.timebox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.leadBar {
+  padding: 5px 0;
+}
+.lead small,
+.lead caption {
+  font:
+    600 12px/1.5 'Segoe UI',
+    sans-serif;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  text-align: left;
+}
+.lead small {
+  display: block;
+}
+.lead caption {
+  letter-spacing: 0.04em;
+  color: var(--dim);
+  margin-bottom: 6px;
+}
+.lead a,
+.lead button,
+.lead summary,
+.lead i,
+.lead thead th:last-child,
+.return-review {
+  color: var(--blue);
+  font-weight: 600;
+}
+.lead i {
+  font-weight: 400;
+}
+.lead button {
+  text-align: left;
+}
+.leadGrid {
+  display: grid;
+  grid-template-columns: 42% 52%;
+  justify-content: space-between;
+  margin: 25px 0;
+}
+.leadGrid > * {
+  min-width: 0;
+}
+.lead .leadIntro {
+  align-items: center;
+  margin: 10px 0 34px;
+}
+.lead h2,
+.lead h3 {
+  font: normal clamp(2.3rem, 5.3cqw, 3.7rem)/1.1 var(--serif);
+  letter-spacing: -0.05em;
+  margin: 10px 0 16px;
+}
+.lead h3 {
+  font-size: clamp(1.75rem, 3.1cqw, 2.2rem);
+  letter-spacing: -0.035em;
+}
+.lead p {
+  color: var(--dim);
+  margin: 8px 0 16px;
+  max-width: 58ch;
+}
+.leadIntro p {
+  font-size: 1.08rem;
+  max-width: 43ch;
+}
+.lead p b {
+  color: var(--ink);
+}
+.lead table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+}
+.lead th,
+.lead td {
+  padding: 9px 6px;
+  text-align: right;
+  border-bottom: 1px solid var(--hair);
+  font-variant-numeric: tabular-nums;
+}
+.lead th:first-child {
+  text-align: left;
+}
+.lead tbody th {
+  font-weight: 400;
+}
+.lead tbody tr:last-child > * {
+  font-weight: 600;
+  background: var(--field, #efeee6);
+}
+.lead .stop,
+.lead tbody tr:last-child td:first-of-type {
+  color: var(--warning, #913714);
+}
+.leadNav {
+  border-block: 1px solid var(--rule, #a6a89e);
+  justify-content: start;
+  gap: clamp(20px, 4cqw, 55px);
+  padding: 3px 0;
+  scroll-margin-top: 12px;
+}
+.leadNav button {
+  color: var(--ink);
+  min-height: 48px;
+  border-bottom: 2px solid transparent;
+}
+.leadNav button[aria-pressed='true'] {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+.lead .riskList button {
+  padding: 14px 12px;
+  width: 100%;
+  border-bottom: 1px solid var(--hair);
+  color: var(--ink);
+  font-weight: 500;
+}
+.lead .riskList b {
+  font-size: 14px;
+  font-weight: 600;
+}
+.lead .riskList small {
+  font-size: 11px;
+  color: var(--dim);
+  margin-top: 3px;
+}
+.lead .riskList [aria-pressed='true'],
+.timebox [aria-pressed='true'] {
+  background: var(--selection, #e5ebfa);
+  box-shadow: inset 3px 0 var(--blue);
+  color: var(--blue);
+  font-weight: 600;
+}
+.leadFocus {
+  scroll-margin-top: 18px;
+}
+.leadFocus:focus {
+  outline: 0;
+}
+.leadFocus > small:first-child,
+.leadFocus article > small:first-child {
+  color: var(--blue);
+  padding-top: 10px;
+}
+.leadFocus > button {
+  display: flex;
+}
+.lead .mini {
+  font-size: 0.9rem;
+}
+.lead ol {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+}
+.lead li {
+  display: grid;
+  grid-template-columns: 6.4rem 1fr;
+  gap: 6px;
+  border-top: 1px solid var(--hair);
+  padding: 12px 0;
+}
+.lead li b {
+  color: var(--blue);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.94rem;
+}
+.lead li p,
+.lead .signal p {
+  margin: 4px 0 0;
+}
+.lead details,
+.signal {
+  border-top: 1px solid var(--hair);
+}
+.lead summary {
+  display: flex;
+  justify-content: space-between;
+}
+.lead summary::after {
+  content: '+';
+}
+.lead details[open] summary::after {
+  content: '−';
+}
+.timebox {
+  justify-content: start;
+}
+.timebox button {
+  padding: 0 14px;
+}
+.signal {
+  padding: 12px 0;
+}
+.leadBar:last-child {
+  border-top: 1px solid var(--hair);
+}
+@container (max-width:750px) {
+  .leadGrid {
+    display: block;
+  }
+  .leadGrid > * + * {
+    margin-top: 22px;
+  }
+  .leadNav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 8px;
+  }
+  .leadBar {
+    font-size: 0.9rem;
+    gap: 6px;
+  }
+  .lead small,
+  .lead caption {
+    font-size: 11px;
+    letter-spacing: 0.045em;
+  }
+  .lead table {
+    font-size: 0.9rem;
+  }
+  .lead th,
+  .lead td {
+    padding: 9px 3px;
+  }
+  .lead .leadIntro {
+    margin: 6px 0 24px;
+  }
+  .lead li {
+    grid-template-columns: 5.7rem 1fr;
+  }
+  .lead li b {
+    font-size: 0.86rem;
+  }
+  .leadBar,
+  .timebox {
+    flex-wrap: wrap;
+  }
+}
+@container (max-width:315px) {
+  .lead table {
+    table-layout: fixed;
+    font-size: 0.84rem;
+  }
+  .lead li,
+  .leadNav {
+    display: block;
+  }
+  .leadNav button {
+    display: flex;
+    width: 100%;
+  }
+  .lead .riskList button {
+    flex-wrap: wrap;
+  }
+}

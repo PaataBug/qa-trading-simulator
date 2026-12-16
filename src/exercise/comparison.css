@@ -1,0 +1,272 @@
+.comparison button,
+.repeatGroup {
+  font-weight: 500;
+}
+.compareNav,
+.pairLinks,
+.runActions,
+.prior,
+.repeatGroup,
+.contrast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  flex-wrap: wrap;
+}
+.compareNav {
+  font-size: 0.92rem;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--rule);
+  color: var(--muted);
+}
+.comparison h1 {
+  margin: 28px 0 16px;
+  font-size: clamp(2.6rem, 5.5cqw, 3.9rem);
+  outline: none;
+}
+.prior {
+  justify-content: start;
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+.prior select {
+  border-bottom: 1px solid var(--rule);
+  color: var(--blue);
+  padding: 0 12px 0 0;
+}
+.contrast {
+  margin: 32px 0 26px;
+  justify-content: start;
+  gap: 10px 30px;
+}
+.contrast h2 {
+  font-size: clamp(2rem, 3.45cqw, 2.55rem);
+  margin: 0;
+}
+.contrast p {
+  font-size: 1.08rem;
+  color: #394049;
+  flex: 1 1 32ch;
+}
+.matrix {
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+.matrix > div {
+  display: grid;
+  grid-template-columns: 26% 37% 37%;
+  align-items: center;
+  padding: 12px 0;
+  overflow-wrap: anywhere;
+}
+.matrix > div + div {
+  border-top: 1px solid var(--rule);
+}
+.matrix > div > * {
+  padding: 0 12px 0 0;
+}
+.matrix > div > :first-child,
+.matrix small,
+.matrixNote,
+.repeatHint {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.matrix small {
+  display: block;
+  font-size: 0.84rem;
+}
+.matrixHead b {
+  font:
+    normal clamp(1.35rem, 2.6cqw, 1.9rem)/1.35 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+}
+.matrix .matrixHead {
+  padding: 16px 0;
+}
+.matrix .divergence {
+  background: #e9edfa;
+  color: var(--blue);
+  font-weight: 600;
+  box-shadow:
+    -10px 0 #e9edfa,
+    -13px 0 var(--blue);
+}
+.matrix .divergence > *:first-child,
+.matrix .divergence small {
+  color: var(--blue);
+}
+.matrix .divergence small {
+  font-weight: 400;
+}
+.matrix .blocked {
+  color: #9e370b;
+  font-weight: 600;
+}
+.matrix .passed {
+  color: var(--green);
+  font-weight: 600;
+}
+.matrixNote {
+  margin: 15px 0 8px;
+}
+.archived {
+  border-top: 1px solid var(--ink);
+  margin-top: 20px;
+  padding-top: 24px;
+}
+.archived > strong {
+  color: var(--blue);
+  font-weight: 600;
+}
+.repeatHint {
+  margin-top: 32px;
+  padding-top: 15px;
+  border-top: 1px solid var(--rule);
+}
+.runActions {
+  border-top: 1px solid var(--ink);
+  margin-top: 26px;
+  padding-top: 18px;
+}
+.repeatHint + .runActions {
+  border: 0;
+  margin-top: 0;
+}
+.runActions .backDesk {
+  width: auto;
+  margin: 0 auto 0 0;
+  border: 0;
+  padding: 0;
+}
+.inspection .runActions .compareButton {
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  padding: 0 19px;
+}
+.repeatGroup {
+  gap: 0;
+  background: var(--blue);
+}
+.inspection .runActions .repeat {
+  color: white;
+  padding: 0 16px;
+}
+.repeatGroup label {
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  border-left: 1px solid #ffffff66;
+  position: relative;
+  color: white;
+  width: 42px;
+  height: 44px;
+}
+.repeatGroup select {
+  min-width: 0;
+  max-width: 100%;
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.repeatGroup:focus-within {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+.caseLine .quickCompare + button {
+  margin-left: 0;
+}
+@container (max-width:760px) {
+  .matrix > div {
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 10px;
+    padding: 10px 0;
+  }
+  .matrix > div > :first-child {
+    grid-column: 1/-1;
+    font-size: 0.81rem;
+  }
+  .matrix .matrixHead > span {
+    display: none;
+  }
+  .matrix .matrixHead {
+    position: sticky;
+    top: 0;
+    background: var(--paper);
+    border-bottom: 1px solid var(--ink);
+    padding: 10px 0;
+  }
+  .matrix > div > * {
+    padding: 0;
+  }
+  .matrix small {
+    font-size: 0.76rem;
+  }
+  .matrix .divergence small {
+    display: inline;
+    margin-left: 12px;
+  }
+  .matrix {
+    font-size: 0.94rem;
+  }
+  .contrast {
+    margin: 20px 0;
+  }
+  .contrast p {
+    font-size: 1rem;
+  }
+  .comparison h1 {
+    margin: 18px 0 12px;
+  }
+  .prior {
+    gap: 0;
+  }
+  .prior select {
+    width: 100%;
+  }
+  .runActions {
+    gap: 14px;
+  }
+  .repeatGroup {
+    width: 100%;
+    flex-wrap: nowrap;
+  }
+  .repeatGroup .repeat {
+    flex: 1;
+  }
+  .caseLine .quickCompare {
+    margin-left: 0;
+  }
+  .caseLine .quickCompare + button {
+    margin-left: auto;
+  }
+}
+@container (max-width:380px) {
+  .compareNav,
+  .caseLine .quickCompare,
+  .caseLine .quickCompare + button {
+    font-size: 0.79rem;
+  }
+  .runActions {
+    font-size: 0.87rem;
+  }
+  .matrix {
+    font-size: 0.89rem;
+  }
+  .matrixHead b {
+    font-size: 1.2rem;
+  }
+  .matrix small {
+    font-size: 0.71rem;
+  }
+  .matrix .divergence {
+    box-shadow:
+      -6px 0 #e9edfa,
+      -9px 0 var(--blue);
+  }
+}

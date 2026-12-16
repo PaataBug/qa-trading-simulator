@@ -1,0 +1,370 @@
+{
+  "case": "Fictional A17 retry simulation",
+  "source": "order-retry.spec.ts",
+  "sha256": "934928a5b5c1d2505e020f0abceac18eca9e72cbb04405b3a5b01d1df0c9243f",
+  "line": 27,
+  "assertion": "expect(ids.length, 'A17 must resolve to one distinct accepted order').toBe(1)",
+  "clock": "Milliseconds from first POST, rounded to 0.1 ms. Observation is an independent SQL read. Null HTTP means browser timeout.",
+  "runs": [
+    {
+      "id": "b412a5c9",
+      "mode": "defect",
+      "result": "failed",
+      "browser": "Chromium",
+      "calls": [
+        {
+          "request": "R-101",
+          "order": "O-301",
+          "outcome": "Created",
+          "startMs": 0.0,
+          "http": null,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        },
+        {
+          "request": "R-102",
+          "order": "O-302",
+          "outcome": "Created",
+          "startMs": 4194.9,
+          "http": 201,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        }
+      ],
+      "observedMs": 700.5,
+      "timeoutMs": 3003.6,
+      "orders": [
+        {
+          "id": "O-301",
+          "filled": 100,
+          "open": 0
+        },
+        {
+          "id": "O-302",
+          "filled": 100,
+          "open": 0
+        }
+      ],
+      "fills": [
+        {
+          "id": "F-301",
+          "order": "O-301",
+          "quantity": 100
+        },
+        {
+          "id": "F-302",
+          "order": "O-302",
+          "quantity": 100
+        }
+      ],
+      "net": 200,
+      "open": 0,
+      "confirmations": 1
+    },
+    {
+      "id": "305e46c3",
+      "mode": "defect",
+      "result": "failed",
+      "browser": "Chromium",
+      "calls": [
+        {
+          "request": "R-103",
+          "order": "O-303",
+          "outcome": "Created",
+          "startMs": 0.0,
+          "http": null,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        },
+        {
+          "request": "R-104",
+          "order": "O-304",
+          "outcome": "Created",
+          "startMs": 4053.9,
+          "http": 201,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        }
+      ],
+      "observedMs": 639.6,
+      "timeoutMs": 3013.4,
+      "orders": [
+        {
+          "id": "O-303",
+          "filled": 100,
+          "open": 0
+        },
+        {
+          "id": "O-304",
+          "filled": 100,
+          "open": 0
+        }
+      ],
+      "fills": [
+        {
+          "id": "F-303",
+          "order": "O-303",
+          "quantity": 100
+        },
+        {
+          "id": "F-304",
+          "order": "O-304",
+          "quantity": 100
+        }
+      ],
+      "net": 200,
+      "open": 0,
+      "confirmations": 1
+    },
+    {
+      "id": "9ba0f9d7",
+      "mode": "hidden",
+      "result": "failed",
+      "browser": "Chromium",
+      "calls": [
+        {
+          "request": "R-101",
+          "order": "O-301",
+          "outcome": "Created",
+          "startMs": 0.0,
+          "http": null,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        },
+        {
+          "request": "R-102",
+          "order": "O-302",
+          "outcome": "Created",
+          "startMs": 4058.8,
+          "http": 201,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        }
+      ],
+      "observedMs": 623.6,
+      "timeoutMs": 3015.3,
+      "orders": [
+        {
+          "id": "O-301",
+          "filled": 100,
+          "open": 0
+        },
+        {
+          "id": "O-302",
+          "filled": 0,
+          "open": 100
+        }
+      ],
+      "fills": [
+        {
+          "id": "F-301",
+          "order": "O-301",
+          "quantity": 100
+        }
+      ],
+      "net": 100,
+      "open": 100,
+      "confirmations": 1
+    },
+    {
+      "id": "7ae4e25e",
+      "mode": "hidden",
+      "result": "failed",
+      "browser": "Chromium",
+      "calls": [
+        {
+          "request": "R-103",
+          "order": "O-303",
+          "outcome": "Created",
+          "startMs": 0,
+          "http": null,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        },
+        {
+          "request": "R-104",
+          "order": "O-304",
+          "outcome": "Created",
+          "startMs": 4053.6,
+          "http": 201,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        }
+      ],
+      "observedMs": 587.8,
+      "timeoutMs": 3007.5,
+      "orders": [
+        {
+          "id": "O-303",
+          "filled": 100,
+          "open": 0
+        },
+        {
+          "id": "O-304",
+          "filled": 0,
+          "open": 100
+        }
+      ],
+      "fills": [
+        {
+          "id": "F-303",
+          "order": "O-303",
+          "quantity": 100
+        }
+      ],
+      "net": 100,
+      "open": 100,
+      "confirmations": 1
+    },
+    {
+      "id": "440a1a64",
+      "mode": "corrected",
+      "result": "passed",
+      "browser": "Chromium",
+      "calls": [
+        {
+          "request": "R-101",
+          "order": "O-301",
+          "outcome": "Created",
+          "startMs": 0.0,
+          "http": null,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        },
+        {
+          "request": "R-102",
+          "order": "O-301",
+          "outcome": "Replayed",
+          "startMs": 3094.9,
+          "http": 200,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        }
+      ],
+      "observedMs": 827.6,
+      "timeoutMs": 3009.3,
+      "orders": [
+        {
+          "id": "O-301",
+          "filled": 100,
+          "open": 0
+        }
+      ],
+      "fills": [
+        {
+          "id": "F-301",
+          "order": "O-301",
+          "quantity": 100
+        }
+      ],
+      "net": 100,
+      "open": 0,
+      "confirmations": 1
+    },
+    {
+      "id": "a897ae1c",
+      "mode": "corrected",
+      "result": "passed",
+      "browser": "Chromium",
+      "calls": [
+        {
+          "request": "R-103",
+          "order": "O-303",
+          "outcome": "Created",
+          "startMs": 0.0,
+          "http": null,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        },
+        {
+          "request": "R-104",
+          "order": "O-303",
+          "outcome": "Replayed",
+          "startMs": 4025.0,
+          "http": 200,
+          "terms": {
+            "reference": "A17",
+            "side": "Buy",
+            "quantity": 100,
+            "kind": "Market",
+            "instrument": "SIM-A"
+          }
+        }
+      ],
+      "observedMs": 489.5,
+      "timeoutMs": 3005.9,
+      "orders": [
+        {
+          "id": "O-303",
+          "filled": 100,
+          "open": 0
+        }
+      ],
+      "fills": [
+        {
+          "id": "F-303",
+          "order": "O-303",
+          "quantity": 100
+        }
+      ],
+      "net": 100,
+      "open": 0,
+      "confirmations": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "01-portfolio",
+    "title": "Quality Engineering Portfolio",
+    "description": "I traced a lost confirmation from the browser to the ledger. In this fictional trading case the position looked right, but 100 units were still open. See why I would hold the release.",
+    "short": "I found 100 units still open behind a correct-looking position in a trading simulator.",
+    "alt": "One instruction. Two orders. Two tickets show O-301 filled and O-302 open. Position +100, another 100 open.",
+    "cover": "One instruction. Two orders."
+  },
+  {
+    "slug": "02-tests",
+    "title": "Playwright & TypeScript Tests",
+    "description": "I used Playwright, TypeScript and PostgreSQL to test a retry in a fictional trading simulator. Reproduce the duplicate order, inspect the assertion and compare the corrected run.",
+    "short": "Reproduce a duplicate order in a simulator and inspect my Playwright assertion.",
+    "alt": "What should a retry return? A test panel shows one expected order ID and two observed.",
+    "cover": "What should a retry return?"
+  },
+  {
+    "slug": "03-investigation",
+    "title": "AI-Assisted QA Investigation",
+    "description": "Claude Code investigated a lost confirmation in a trading simulator. Codex checked the claims. I approved the two revised drafts. See what changes when order history is missing.",
+    "short": "Compare two reviewed AI drafts from the same simulated timeout, with and without order history.",
+    "alt": "Can I trust this draft? The marked-up retest replaces O-301 with the first ID from the new run.",
+    "cover": "Can I trust this draft?"
+  }
+]

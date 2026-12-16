@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" font-weight="normal" role="img" aria-labelledby="title">
+ <title id="title">Can I trust this draft? The marked-up retest replaces O-301 with the first ID from the new run.</title>
+ <rect width="1200" height="628" fill="#dce5ff"/>
+ <path d="M64 92H1136M64 533H1136" stroke="#151e35" stroke-width="2"/>
+ <text x="72" y="66" text-anchor="start" fill="#151e35" font-family="Arial" font-size="23" font-weight="bold" letter-spacing="2.5">03    /    AI INVESTIGATION</text>
+ <text x="1126" y="66" text-anchor="end" fill="#151e35" font-family="Consolas" font-size="27" font-weight="bold">A17</text>
+ <text x="72" y="258" text-anchor="start" fill="#151e35" font-family="Georgia" font-size="105" letter-spacing="-4">Can I trust</text>
+ <text x="70" y="371" text-anchor="start" fill="#203fb6" font-family="Georgia" font-size="112" font-style="italic" letter-spacing="-4">this draft?</text>
+ <text x="77" y="464" text-anchor="start" fill="#151e35" font-family="Segoe UI" font-size="35" font-weight="600">O-301   →   First ID in this run</text>
+ <g transform="translate(743 126) rotate(-7 160 170)">
+ <path d="M11 13H284L346 75V379H11Z" fill="#203fb6"/>
+ <path d="M0 0H269L331 62V366H0Z" fill="#fbf8ee" stroke="#151e35" stroke-width="4"/>
+ <path d="M269 0V62H331M30 88H297M30 119H244M30 310H265" stroke="#151e35" stroke-width="3" fill="none"/>
+ <text x="31" y="55" text-anchor="start" fill="#151e35" font-family="Arial" font-size="23" font-weight="bold" letter-spacing="2.5">RETEST</text><text x="30" y="190" text-anchor="start" fill="#151e35" font-family="Consolas" font-size="55" font-weight="bold">O-301</text>
+ <path d="M22 185L197 154M25 177L194 165" stroke="#ef6949" stroke-width="6" stroke-linecap="round"/>
+ <text x="32" y="268" text-anchor="start" fill="#203fb6" font-family="Georgia" font-size="61" font-style="italic">first ID</text>
+ <path d="M23 280Q117 265 246 278M228 164q49 0 27 69l-16-27m16 27 24-19" fill="none" stroke="#203fb6" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <text x="73" y="587" text-anchor="start" fill="#151e35" font-family="Georgia" font-size="29" >Paata Bugianishvili</text>
+ <text x="1127" y="586" text-anchor="end" fill="#151e35" font-family="Segoe UI" font-size="23" >Trading simulator</text>
+ </svg>

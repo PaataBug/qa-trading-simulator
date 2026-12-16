@@ -1,0 +1,49 @@
+name: portfolio-repro-lab
+services:
+  db:
+    image: postgres:17-alpine@sha256:af0fdbc877fc571fd90e131fc083cd84b6ab35e2123a34192592c016cffb8428
+    network_mode: none
+    environment:
+      POSTGRES_DB: order_lab
+    # No TCP listener. Only the dedicated app and db containers share this socket.
+    entrypoint:
+      - /bin/sh
+      - -ec
+      - |
+        export POSTGRES_PASSWORD=$$(head -c 48 /dev/urandom | base64)
+        exec docker-entrypoint.sh postgres -c listen_addresses='' -c hba_file=/etc/order-lab.hba
+    volumes:
+      - records:/var/lib/postgresql/data
+      - socket:/var/run/postgresql
+      - ./lab/pg_hba.conf:/etc/order-lab.hba:ro
+      - ./lab/001.sql:/docker-entrypoint-initdb.d/001.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "test \"$$(cat /proc/1/comm)\" = postgres && pg_isready -q -d order_lab -U order_desk"]
+      interval: 2s
+      timeout: 4s
+      retries: 35
+  desk:
+    image: node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f
+    user: node
+    environment:
+      ORDER_LAB_MODE: ${ORDER_LAB_MODE:-review}
+    working_dir: /app
+    read_only: true
+    init: true
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${ORDER_LAB_PORT:-4188}:4188"
+    volumes:
+      - socket:/var/run/postgresql:ro
+      - ./.build/order-lab:/app:ro
+    command: ["node", "api.cjs"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4188/health').then(r=>process.exit(r.ok?0:1))"]
+      interval: 4s
+      timeout: 4s
+      retries: 15
+volumes:
+  records:
+  socket:

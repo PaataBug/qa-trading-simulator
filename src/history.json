@@ -1,0 +1,1296 @@
+{
+  "version": 1,
+  "runs": [
+    {
+      "id": "052d2da6-743",
+      "commit": "ad39496f64e15d5c83a4f2ee599e97d92943568b",
+      "source": "Local",
+      "started": "2026-12-16T18:04:25.591Z",
+      "mode": "hidden",
+      "checks": [
+        {
+          "key": "ac9e325a289b",
+          "file": "automation/tests/order-retry.spec.ts",
+          "line": 27,
+          "excerpt": "expect(ids.length, 'A17 must resolve to one distinct accepted order').toBe(1)",
+          "title": "Retrying A17 after a lost confirmation must leave exactly one order",
+          "browser": "chromium",
+          "project": "hidden",
+          "report": "result",
+          "repetition": 1,
+          "demo": true,
+          "attempts": [
+            {
+              "status": "failed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 5492,
+              "start": "2026-12-16T18:04:44.352Z"
+            }
+          ],
+          "first": "failed",
+          "final": "failed",
+          "outcome": "Duplicate",
+          "trace": false,
+          "observed": 436.39999997615814,
+          "abort": 3001.899999976158,
+          "http": 201,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              301,
+              302
+            ],
+            "net": 100,
+            "open": 100,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        },
+        {
+          "key": "ac9e325a289b",
+          "file": "automation/tests/order-retry.spec.ts",
+          "line": 27,
+          "excerpt": "expect(ids.length, 'A17 must resolve to one distinct accepted order').toBe(1)",
+          "title": "Retrying A17 after a lost confirmation must leave exactly one order",
+          "browser": "chromium",
+          "project": "hidden",
+          "report": "result",
+          "repetition": 2,
+          "demo": true,
+          "attempts": [
+            {
+              "status": "failed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 6204,
+              "start": "2026-12-16T18:04:52.217Z"
+            }
+          ],
+          "first": "failed",
+          "final": "failed",
+          "outcome": "Duplicate",
+          "trace": false,
+          "observed": 629.5999999642372,
+          "abort": 3004.7999999523163,
+          "http": 201,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              303,
+              304
+            ],
+            "net": 100,
+            "open": 100,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        }
+      ],
+      "missing": [],
+      "reports": [
+        {
+          "report": "result",
+          "digest": "7d50632417e41cf641de5049d7e9fde99140951b8120a6cdbd8fdc4d588e3f72"
+        }
+      ]
+    },
+    {
+      "id": "e66b65cc-5d1",
+      "commit": "ad39496f64e15d5c83a4f2ee599e97d92943568b",
+      "source": "Local",
+      "started": "2026-12-16T18:02:51.762Z",
+      "mode": "hidden",
+      "checks": [
+        {
+          "key": "ac9e325a289b",
+          "file": "automation/tests/order-retry.spec.ts",
+          "line": 27,
+          "excerpt": "expect(ids.length, 'A17 must resolve to one distinct accepted order').toBe(1)",
+          "title": "Retrying A17 after a lost confirmation must leave exactly one order",
+          "browser": "chromium",
+          "project": "hidden",
+          "report": "result",
+          "repetition": 1,
+          "demo": true,
+          "attempts": [
+            {
+              "status": "failed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 10530,
+              "start": "2026-12-16T18:03:27.579Z"
+            }
+          ],
+          "first": "failed",
+          "final": "failed",
+          "outcome": "Inconclusive",
+          "trace": false,
+          "observed": null,
+          "abort": 3006.300000011921,
+          "http": 201,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              301,
+              302
+            ],
+            "net": 100,
+            "open": 100,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        },
+        {
+          "key": "ac9e325a289b",
+          "file": "automation/tests/order-retry.spec.ts",
+          "line": 27,
+          "excerpt": "expect(ids.length, 'A17 must resolve to one distinct accepted order').toBe(1)",
+          "title": "Retrying A17 after a lost confirmation must leave exactly one order",
+          "browser": "chromium",
+          "project": "hidden",
+          "report": "result",
+          "repetition": 2,
+          "demo": true,
+          "attempts": [
+            {
+              "status": "failed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 7974,
+              "start": "2026-12-16T18:03:46.838Z"
+            }
+          ],
+          "first": "failed",
+          "final": "failed",
+          "outcome": "Duplicate",
+          "trace": false,
+          "observed": 749.6000000238419,
+          "abort": 3004.800000011921,
+          "http": 201,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              303,
+              304
+            ],
+            "net": 100,
+            "open": 100,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        }
+      ],
+      "missing": [],
+      "reports": [
+        {
+          "report": "result",
+          "digest": "e36673297477c383069d4e46bd81ade86370ffae77b5c89c93d9f1c9427200cf"
+        }
+      ]
+    },
+    {
+      "id": "268ff2aa-ea1",
+      "commit": "ad39496f64e15d5c83a4f2ee599e97d92943568b",
+      "source": "Local",
+      "started": "2026-12-16T18:01:56.956Z",
+      "mode": "corrected",
+      "checks": [
+        {
+          "key": "32b940470f04",
+          "file": "automation/tests/order-retry.spec.ts",
+          "line": 27,
+          "excerpt": "expect(ids.length, 'A17 must resolve to one distinct accepted order').toBe(1)",
+          "title": "Retrying A17 after a lost confirmation must leave exactly one order",
+          "browser": "chromium",
+          "project": "corrected",
+          "report": "result",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 6124,
+              "start": "2026-12-16T18:02:16.956Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 531.8000000119209,
+          "abort": 3013.100000023842,
+          "http": 200,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              301
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        },
+        {
+          "key": "32b940470f04",
+          "file": "automation/tests/order-retry.spec.ts",
+          "line": 27,
+          "excerpt": "expect(ids.length, 'A17 must resolve to one distinct accepted order').toBe(1)",
+          "title": "Retrying A17 after a lost confirmation must leave exactly one order",
+          "browser": "chromium",
+          "project": "corrected",
+          "report": "result",
+          "repetition": 2,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 6068,
+              "start": "2026-12-16T18:02:26.339Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 602.5,
+          "abort": 3012.900000035763,
+          "http": 200,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              303
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        }
+      ],
+      "missing": [],
+      "reports": [
+        {
+          "report": "result",
+          "digest": "186c3cab48fc0103794e08436fd38d3e1acc7b5a22388861792e678ccd434010"
+        }
+      ]
+    },
+    {
+      "id": "fbaee078-632",
+      "commit": "e8146739fba8f6a3e25cde27832eca830224e4b4",
+      "source": "Local",
+      "started": "2026-12-16T18:09:06.530Z",
+      "mode": "extended",
+      "checks": [
+        {
+          "key": "81187a792157",
+          "file": "automation/tests/pair.spec.ts",
+          "line": 12,
+          "excerpt": "test('Shared reference • ' + account, async ({ page, context }, info) => {",
+          "title": "Shared reference • A",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "pair1",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 4884,
+              "start": "2026-12-16T18:09:23.966Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": 735,
+          "facts": {
+            "ids": [
+              301
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "945bb6a525b2",
+          "file": "automation/tests/pair.spec.ts",
+          "line": 12,
+          "excerpt": "test('Shared reference • ' + account, async ({ page, context }, info) => {",
+          "title": "Shared reference • B",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "pair1",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 5586,
+              "start": "2026-12-16T18:09:23.942Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": 735,
+          "facts": {
+            "ids": [
+              302
+            ],
+            "net": 37,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 37,
+            "requests": 1
+          }
+        },
+        {
+          "key": "81187a792157",
+          "file": "automation/tests/pair.spec.ts",
+          "line": 12,
+          "excerpt": "test('Shared reference • ' + account, async ({ page, context }, info) => {",
+          "title": "Shared reference • A",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "pair2",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 4718,
+              "start": "2026-12-16T18:09:36.396Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": 762,
+          "facts": {
+            "ids": [
+              304
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "945bb6a525b2",
+          "file": "automation/tests/pair.spec.ts",
+          "line": 12,
+          "excerpt": "test('Shared reference • ' + account, async ({ page, context }, info) => {",
+          "title": "Shared reference • B",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "pair2",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 5379,
+              "start": "2026-12-16T18:09:36.331Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": 762,
+          "facts": {
+            "ids": [
+              303
+            ],
+            "net": 37,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 37,
+            "requests": 1
+          }
+        },
+        {
+          "key": "81187a792157",
+          "file": "automation/tests/pair.spec.ts",
+          "line": 12,
+          "excerpt": "test('Shared reference • ' + account, async ({ page, context }, info) => {",
+          "title": "Shared reference • A",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "pair3",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 5679,
+              "start": "2026-12-16T18:09:47.306Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": 769,
+          "facts": {
+            "ids": [
+              305
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "945bb6a525b2",
+          "file": "automation/tests/pair.spec.ts",
+          "line": 12,
+          "excerpt": "test('Shared reference • ' + account, async ({ page, context }, info) => {",
+          "title": "Shared reference • B",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "pair3",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 6109,
+              "start": "2026-12-16T18:09:47.423Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": 769,
+          "facts": {
+            "ids": [
+              306
+            ],
+            "net": 37,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 37,
+            "requests": 1
+          }
+        },
+        {
+          "key": "46c7eb658a2b",
+          "file": "automation/tests/lifecycle.spec.ts",
+          "line": 64,
+          "excerpt": "test('Retry after explicit rejection', async ({ page }, info) => {",
+          "title": "Retry after explicit rejection",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "lifecycle",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 1546,
+              "start": "2026-12-16T18:09:59.118Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [],
+            "net": 0,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 0,
+            "requests": 2
+          }
+        },
+        {
+          "key": "973a206b07f5",
+          "file": "automation/tests/lifecycle.spec.ts",
+          "line": 103,
+          "excerpt": "test('Partial fill then cancel twice', async ({ page }, info) => {",
+          "title": "Partial fill then cancel twice",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "lifecycle",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 4349,
+              "start": "2026-12-16T18:10:00.934Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              307
+            ],
+            "net": 40,
+            "open": 0,
+            "cancelled": 60,
+            "filled": 40,
+            "requests": 1
+          }
+        },
+        {
+          "key": "514ac3db3a29",
+          "file": "automation/tests/lifecycle.spec.ts",
+          "line": 149,
+          "excerpt": "test(",
+          "title": "Older pending snapshot after final fill 390",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "lifecycle",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 7006,
+              "start": "2026-12-16T18:10:05.297Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              308
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "bf177d0fdcf3",
+          "file": "automation/tests/lifecycle.spec.ts",
+          "line": 149,
+          "excerpt": "test(",
+          "title": "Older pending snapshot after final fill 1280",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "lifecycle",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 4830,
+              "start": "2026-12-16T18:10:12.330Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              309
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "5a84baa9704b",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "normal",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 1525,
+              "start": "2026-12-16T18:10:21.982Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              310
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "008f9c34c2ea",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "retry",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 5065,
+              "start": "2026-12-16T18:10:23.689Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 481.19999998807907,
+          "abort": 3010.2999999523163,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              311
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        },
+        {
+          "key": "4dd48a2c8f61",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "lookup",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 5107,
+              "start": "2026-12-16T18:10:28.771Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 453.69999998807907,
+          "abort": 3013.199999988079,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              313
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "679e2ad65220",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "reload-hold",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 1363,
+              "start": "2026-12-16T18:10:33.888Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              314
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "21beab0d8216",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "reload-timeout",
+          "browser": "chromium",
+          "project": "chromium",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 0,
+              "retry": 0,
+              "duration": 5180,
+              "start": "2026-12-16T18:10:35.262Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 467.9000000357628,
+          "abort": 3035.800000011921,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              315
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "c4d2e000130a",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "normal",
+          "browser": "firefox",
+          "project": "firefox",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 4045,
+              "start": "2026-12-16T18:10:43.810Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              316
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "fe89e30ffad9",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "retry",
+          "browser": "firefox",
+          "project": "firefox",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 5764,
+              "start": "2026-12-16T18:10:48.775Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 635,
+          "abort": 3003,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              317
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        },
+        {
+          "key": "3f398e75b839",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "lookup",
+          "browser": "firefox",
+          "project": "firefox",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 5451,
+              "start": "2026-12-16T18:10:54.564Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 688,
+          "abort": 3013,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              319
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "a9965cd9c325",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "reload-hold",
+          "browser": "firefox",
+          "project": "firefox",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 2963,
+              "start": "2026-12-16T18:11:00.035Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              320
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "c62d3a596578",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "reload-timeout",
+          "browser": "firefox",
+          "project": "firefox",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 1,
+              "retry": 0,
+              "duration": 6385,
+              "start": "2026-12-16T18:11:03.031Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 532,
+          "abort": 3014,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              321
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "44123b1d3110",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "normal",
+          "browser": "webkit",
+          "project": "webkit",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 2,
+              "retry": 0,
+              "duration": 1528,
+              "start": "2026-12-16T18:11:13.996Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              322
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "fb19f62defd8",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "retry",
+          "browser": "webkit",
+          "project": "webkit",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 2,
+              "retry": 0,
+              "duration": 5555,
+              "start": "2026-12-16T18:11:15.702Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 603.0000000000001,
+          "abort": 3010,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              323
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 2
+          }
+        },
+        {
+          "key": "ea95abdc36e0",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "lookup",
+          "browser": "webkit",
+          "project": "webkit",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 2,
+              "retry": 0,
+              "duration": 5950,
+              "start": "2026-12-16T18:11:21.292Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 654,
+          "abort": 3005.0000000000005,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              325
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "3b6af9e76e88",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "reload-hold",
+          "browser": "webkit",
+          "project": "webkit",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 2,
+              "retry": 0,
+              "duration": 2533,
+              "start": "2026-12-16T18:11:27.272Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": null,
+          "abort": null,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              326
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        },
+        {
+          "key": "99fc15e15366",
+          "file": "automation/tests/smoke.spec.ts",
+          "line": 12,
+          "excerpt": "test(action, async ({ page }, info) => {",
+          "title": "reload-timeout",
+          "browser": "webkit",
+          "project": "webkit",
+          "report": "smoke",
+          "repetition": 1,
+          "demo": false,
+          "attempts": [
+            {
+              "status": "passed",
+              "worker": 2,
+              "retry": 0,
+              "duration": 5254,
+              "start": "2026-12-16T18:11:29.827Z"
+            }
+          ],
+          "first": "passed",
+          "final": "passed",
+          "outcome": "Passed",
+          "trace": false,
+          "observed": 530,
+          "abort": 3009,
+          "http": null,
+          "overlap": null,
+          "facts": {
+            "ids": [
+              327
+            ],
+            "net": 100,
+            "open": 0,
+            "cancelled": 0,
+            "filled": 100,
+            "requests": 1
+          }
+        }
+      ],
+      "missing": [],
+      "reports": [
+        {
+          "report": "pair1",
+          "digest": "4a2f4277315360c87ddefe65379e3210f8dd9ef2b697c3291806a8cbd867dd9c"
+        },
+        {
+          "report": "pair2",
+          "digest": "7f6ca8a301b200438c420a88fe0892cf915c00c86569e118b81d20e1becb3e7e"
+        },
+        {
+          "report": "pair3",
+          "digest": "4b6495840246ed990bab76fb60165fc500c853464004b00f301ec203dda7b783"
+        },
+        {
+          "report": "lifecycle",
+          "digest": "b718c672faa3e9d9c8e29f8b9b59671936c9e889c94a97b5af69f8928efbb6cd"
+        },
+        {
+          "report": "smoke",
+          "digest": "d45db44ecc76514d420dcda99021aaa9da0d3a990c021a3be893e7ead76fe902"
+        }
+      ]
+    }
+  ]
+}

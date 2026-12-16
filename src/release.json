@@ -1,0 +1,91 @@
+{
+  "commit": "fb929141e287babd218db5cc52c3d864db991191",
+  "rows": [
+    {
+      "mode": "hidden",
+      "run": "c230594d-86c",
+      "rep": 1,
+      "observed": 756.1,
+      "abort": 3003.2,
+      "retry": 4076.2,
+      "http": 201,
+      "ids": [
+        301,
+        302
+      ],
+      "filled": 100,
+      "net": 100,
+      "open": 100,
+      "requests": [
+        101,
+        102
+      ],
+      "fill": "F-301"
+    },
+    {
+      "mode": "hidden",
+      "run": "c230594d-86c",
+      "rep": 2,
+      "observed": 1238.9,
+      "abort": 3033.7,
+      "retry": 3188.5,
+      "http": 201,
+      "ids": [
+        303,
+        304
+      ],
+      "filled": 100,
+      "net": 100,
+      "open": 100,
+      "requests": [
+        103,
+        104
+      ],
+      "fill": "F-303"
+    },
+    {
+      "mode": "corrected",
+      "run": "361558a2-4c1",
+      "rep": 1,
+      "observed": 2539.7,
+      "abort": 3005.4,
+      "retry": 3173.4,
+      "http": 200,
+      "ids": [
+        301
+      ],
+      "filled": 100,
+      "net": 100,
+      "open": 0,
+      "requests": [
+        101,
+        102
+      ],
+      "fill": "F-301"
+    },
+    {
+      "mode": "corrected",
+      "run": "361558a2-4c1",
+      "rep": 2,
+      "observed": 1086.5,
+      "abort": 3009.9,
+      "retry": 3123.6,
+      "http": 200,
+      "ids": [
+        303
+      ],
+      "filled": 100,
+      "net": 100,
+      "open": 0,
+      "requests": [
+        103,
+        104
+      ],
+      "fill": "F-303"
+    }
+  ],
+  "core": "4d629114-2e8",
+  "title": "Would I ship it?",
+  "memo": "I’d hold the faulty version. Both runs show +100, but the duplicate leaves another 100 units open. I’d clear the corrected retry only in this simulator.",
+  "defer": "I’d restart the service after the first commit and retry A17 against the same database. I need the original order ID, one fill and zero open before I’d expand the scope."
+}

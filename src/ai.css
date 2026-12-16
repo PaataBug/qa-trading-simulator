@@ -1,0 +1,256 @@
+.aiReview {
+  margin: 55px 0;
+  border-block: 2px solid var(--ink);
+  overflow-wrap: anywhere;
+}
+.aiBar,
+.aiModes,
+.aiState,
+.aiClaims,
+.aiStep,
+.aiSource [role='group'],
+.aiTools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.aiBar {
+  padding: 8px 0;
+  font-size: 0.94rem;
+}
+.aiReview small,
+.aiFine,
+.aiState,
+.aiReview code {
+  font-size: 0.85rem;
+  color: var(--dim);
+}
+.aiReview small {
+  font:
+    600 12px/1.5 'Segoe UI',
+    sans-serif;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.aiReview h2,
+.aiReview h3 {
+  font: normal clamp(2.3rem, 5cqw, 3.7rem)/1.1 var(--serif);
+  letter-spacing: -0.045em;
+  margin: 16px 0;
+}
+.aiReview h3 {
+  font-size: clamp(1.7rem, 3cqw, 2.2rem);
+  letter-spacing: -0.035em;
+}
+.aiReview p {
+  margin: 8px 0 16px;
+  color: var(--dim);
+  max-width: 72ch;
+}
+.aiReview i,
+.aiReview a,
+.aiReview button,
+.aiReview summary {
+  color: var(--blue);
+}
+.aiReview a,
+.aiReview button,
+.aiReview summary {
+  font-weight: 600;
+}
+.aiModes {
+  border-block: 1px solid var(--rule, #b8b9af);
+  padding: 10px 0;
+  margin: 24px 0 12px;
+  justify-content: start;
+  gap: 20px;
+}
+.aiModes button,
+.aiClaims button,
+.aiSource button,
+.aiTools button {
+  color: var(--dim);
+  border-bottom: 2px solid transparent;
+}
+.aiModes button {
+  padding: 0 14px;
+}
+.aiModes button[aria-pressed='true'] {
+  background: var(--selection, #e6ebfc);
+  box-shadow: inset 3px 0 var(--blue);
+  color: var(--blue);
+}
+
+.aiState {
+  padding: 12px 0;
+  scroll-margin: 8px;
+}
+.aiClaims {
+  border-bottom: 1px solid var(--hair);
+  gap: 6px 18px;
+  justify-content: start;
+}
+.aiClaims button,
+.aiSource button,
+.aiTools button {
+  font-size: 0.93rem;
+}
+.aiClaims [aria-pressed='true'],
+.aiTools [aria-pressed='true'],
+.aiSource [aria-pressed='true'] {
+  color: var(--blue);
+  border-color: var(--blue);
+}
+.aiSplit {
+  display: grid;
+  grid-template-columns: 48% 46%;
+  justify-content: space-between;
+  padding: 28px 0;
+  min-height: 410px;
+}
+.aiSplit article {
+  min-width: 0;
+}
+.aiSplit blockquote {
+  margin: 14px 0 0;
+  background: var(--selection, #e6ebfc);
+  border-left: 3px solid var(--blue);
+  padding: 16px 20px;
+  line-height: 1.6;
+}
+.aiCheck .aiSuggested {
+  font: normal 1.28rem/1.45 var(--serif);
+  color: var(--ink);
+}
+.aiStep {
+  border-top: 1px solid var(--hair);
+  padding-top: 9px;
+  margin-top: 24px;
+  font-size: 0.95rem;
+}
+.aiReview pre {
+  font:
+    14px/1.52 Consolas,
+    monospace;
+  margin: 10px 0;
+  white-space: pre-wrap;
+  max-height: 212px;
+  overflow: auto;
+  background: var(--field, #f0efe8);
+  padding: 12px;
+  overflow-wrap: anywhere;
+}
+.aiReview code {
+  display: block;
+  white-space: normal;
+  margin-top: 14px;
+}
+.aiSource [role='group'],
+.aiTools {
+  justify-content: start;
+  gap: 0 14px;
+}
+.aiReview details {
+  border-top: 1px solid var(--hair);
+  padding: 5px 0;
+}
+.aiReview summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.aiReview summary:after {
+  content: '+';
+}
+.aiReview details[open] summary:after {
+  content: '−';
+}
+.aiFiles,
+.aiBar:last-child {
+  border-top: 1px solid var(--hair);
+}
+.aiReview .unknown,
+.aiReview .aiNotice {
+  color: var(--warning, #863719);
+}
+.aiReview h4 {
+  margin: 14px 0 0;
+}
+@container (max-width:750px) {
+  .aiSplit {
+    display: block;
+    padding: 16px 0;
+  }
+  .aiCheck {
+    margin-top: 24px;
+    padding-top: 17px;
+    border-top: 1px solid var(--hair);
+  }
+  .aiModes {
+    gap: 2px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .aiModes button {
+    padding: 4px 8px;
+    text-align: left;
+  }
+  .aiReview small,
+  .aiState {
+    font-size: 11px;
+  }
+  .aiBar,
+  .aiStep,
+  .aiModes button,
+  .aiClaims button {
+    font-size: 0.88rem;
+  }
+  .aiClaims {
+    gap: 0 13px;
+  }
+  .aiState {
+    gap: 0;
+  }
+  .aiSplit blockquote {
+    padding: 12px;
+  }
+  .aiReview pre {
+    font-size: 13px;
+  }
+}
+@container (max-width:315px) {
+  .aiModes {
+    display: block;
+  }
+  .aiModes button {
+    display: flex;
+    width: 100%;
+  }
+
+}
+.aiReview details:not([open]) > :not(summary) {
+  display: none;
+}
+.aiTools button {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@container (max-width:750px) {
+
+}
+
+.aiSplit {
+  grid-template-rows: auto 1fr;
+}
+.aiSplit .aiCheck {
+  grid-column: 2;
+  grid-row: 1 / 3;
+}
+.aiRecords {
+  min-width: 0;
+}
