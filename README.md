@@ -56,7 +56,11 @@ Each command creates a disposable Compose project and removes its containers and
 - [Recorded runs](src/recordings.json) preserve the original timings and order IDs. Compare the relationships between records when you run the tests locally. IDs and timings can change.
 - [Investigation A and B](https://paatabug.dev/investigation/) show how my conclusion changes when order history is unavailable. The two reviewed examples use the same simulated incident. All model output is recorded. No model credentials or live model calls are needed.
 
-## Rebuild and check the website
+## Rebuild the archived website
+
+This repository contains the public simulator, tests and recorded evidence. The website build below reproduces the original four-file snapshot. I maintain the current [portfolio](https://paatabug.dev/) and its [dedicated case study](https://paatabug.dev/work/duplicate-orders/) separately.
+
+The replay, release memo and test history come from different executions. Earlier commit IDs identify private recording revisions. Use the public [retry test](automation/tests/order-retry.spec.ts#L27) and the commands above to reproduce the behavior. Order IDs and timings can vary between runs.
 
 After `npm ci`, run the following from the repository root. Docker is only needed for the simulator exercises.
 
